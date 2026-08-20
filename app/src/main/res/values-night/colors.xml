@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary">#66C985</color>
+    <color name="primary_dark">#173D2A</color>
+    <color name="primary_light">#2E9B57</color>
+
+    <color name="accent">#F4B85A</color>
+    <color name="accent_dark">#D99027</color>
+
+    <color name="background">#101713</color>
+    <color name="card_bg">#18221C</color>
+
+    <color name="text_primary">#F1F7F2</color>
+    <color name="text_secondary">#AEBDB2</color>
+    <color name="text_on_primary">#0B1A10</color>
+
+    <color name="status_healthy">#71D68F</color>
+    <color name="status_warning">#F0B65A</color>
+    <color name="status_danger">#FF7A7A</color>
+
+    <color name="splash_bg">#0D3320</color>
+    <color name="splash_text_secondary">#D9F2E2</color>
+
+    <color name="divider">#304238</color>
+    <color name="input_bg">#141D18</color>
+
+    <color name="card_plant">#193126</color>
+    <color name="card_soil_image">#3A2E1D</color>
+    <color name="card_soil_nutrient">#1C2D36</color>
+    <color name="card_reports">#2A2234</color>
+    <color name="card_profile">#382820</color>
+
+    <color name="surface_soft">#1C2A21</color>
+    <color name="surface_dark">#1C4B34</color>
+
+    <color name="white">#FFFFFF</color>
+
+</resources>

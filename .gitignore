@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+
+# Generated APKs / App Bundles
+*.apk
+*.aab
+
+# Release output
+app/release/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log

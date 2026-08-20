@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main brand colors -->
+    <color name="primary">#1F7A4D</color>
+    <color name="primary_dark">#155A38</color>
+    <color name="primary_light">#4CAF70</color>
+
+    <color name="accent">#F4B85A</color>
+    <color name="accent_dark">#D99027</color>
+
+    <!-- Light theme -->
+    <color name="background">#F7FAF7</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="splash_text_secondary">#52665A</color>
+
+    <color name="text_primary">#183024</color>
+    <color name="text_secondary">#64756B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status colors -->
+    <color name="status_healthy">#2E9B57</color>
+    <color name="status_warning">#D99027</color>
+    <color name="status_danger">#D64545</color>
+
+    <!-- Other surfaces -->
+    <color name="splash_bg">#EAF5ED</color>
+    <color name="divider">#D5E0D9</color>
+    <color name="input_bg">#F4F7F5</color>
+
+    <!-- Dashboard cards -->
+    <color name="card_plant">#E8F5EC</color>
+    <color name="card_soil_image">#F7EEDC</color>
+    <color name="card_soil_nutrient">#E5F0F5</color>
+    <color name="card_reports">#EEE8F5</color>
+    <color name="card_profile">#F5E9E0</color>
+
+    <color name="surface_soft">#EDF5EF</color>
+    <color name="surface_dark">#D9EBDD</color>
+
+    <color name="white">#FFFFFF</color>
+
+</resources>
